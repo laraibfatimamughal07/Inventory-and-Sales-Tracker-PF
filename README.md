@@ -1,9 +1,9 @@
 # Inventory & Sales Tracker (IST)
 A console-based **Inventory & Sales Tracker** developed in **C++** to help small businesses efficiently manage inventory and sales. The application allows users to add and manage products, record sales, keep track of available stock, and save all data in text files so it remains available after restarting the program.
-## 📖 Project Overview
+## Project Overview
 Inventory & Sales Tracker is a simple console application that helps manage products and sales. Users can add new products, update inventory, record customer purchases, and view sales reports through an easy-to-use menu. It allows users to maintain product records, process customer purchases, and monitor sales performance through a menu-driven console interface.
 The project demonstrates the use of arrays, functions, searching, sorting, and file handling in C++.
-## ✨ Features
+## Features
 1. Product Management
 * Add new products
 * Update product price or quantity
